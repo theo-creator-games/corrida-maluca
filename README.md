@@ -2,7 +2,7 @@
 
 Corrida de kart em pixel, com carros feitos de coisas da casa: tênis, banana, caixa de leite, pão, colher, rolo foguete e patinho!
 
-**▶ Jogar:** https://r4fn.github.io/corrida-maluca/
+**▶ Jogar:** https://theo-creator-games.github.io/corrida-maluca/
 
 ## Como jogar
 - **W A S D** ou setas: dirigir · **Espaço**: derrapar · **E**: usar o poder · **P**: pausar
